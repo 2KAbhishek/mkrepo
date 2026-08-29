@@ -42,7 +42,15 @@ Before you begin, ensure you have met the following requirements:
 
 ## Installing mkrepo
 
-To install mkrepo, follow these steps:
+### Automated
+
+```bash
+git clone https://github.com/2kabhishek/mkrepo
+cd mkrepo
+./setup.sh
+```
+
+### Manual
 
 ```bash
 git clone https://github.com/2kabhishek/mkrepo
