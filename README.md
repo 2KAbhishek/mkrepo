@@ -42,20 +42,14 @@ Before you begin, ensure you have met the following requirements:
 
 ## Installing mkrepo
 
-### Automated
-
 ```bash
 git clone https://github.com/2kabhishek/mkrepo
 cd mkrepo
+
+# Automated setup
 ./setup.sh
-```
 
-### Manual
-
-```bash
-git clone https://github.com/2kabhishek/mkrepo
-cd mkrepo
-# Link mkrepo to a directory that's in PATH (~/.local/bin here)
+# Or manual symlink
 ln -sfnv "$PWD/mkrepo.sh" ~/.local/bin/mkrepo
 ```
 
