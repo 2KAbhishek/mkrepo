@@ -41,7 +41,7 @@ add_remote() {
 }
 
 update_and_push() {
-    sed -i "s/$templateName/$repoName/g" README.md
+    sed "s/$templateName/$repoName/g" README.md > README.md.tmp && mv README.md.tmp README.md
     git add README.md
     git commit -m "docs: update README.md"
     git push -u origin main
