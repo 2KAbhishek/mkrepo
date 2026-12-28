@@ -42,6 +42,14 @@ Before you begin, ensure you have met the following requirements:
 
 ## Installing mkrepo
 
+### 🍺 Homebrew (macOS arm64 & Linux)
+
+```bash
+brew install 2KAbhishek/tap/mkrepo
+```
+
+### 🛠️ From Source
+
 ```bash
 git clone https://github.com/2kabhishek/mkrepo
 cd mkrepo
